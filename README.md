@@ -1,4 +1,4 @@
-# game
+# Game
 Un progetto web (css, html e js) di orientamento per condividere progetti autogenerati
 
 
@@ -10,3 +10,7 @@ Utilizzare una versione di vs.code portatile, configurata con git per scaricare 
 * clona il repository
 * utilizza le estensioni vscode per la live preview e lo sviluppo web
 * al prossimo riavvio fai sempre la pull del repository per gli aggiornamenti
+
+## Vedi progetto pubblicato
+
+Vai al link: [https://orientamentobarsanti.github.io/game/](https://orientamentobarsanti.github.io/game/)
